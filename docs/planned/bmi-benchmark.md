@@ -33,7 +33,10 @@ Instead of loading an entire multi-chapter repository and paying huge context co
 Every benchmark run is graded on three axes:
 
 1. **Kill-test recall:** Did the IDE independently reach the ground-truth verdict using tool-backed computation (`op: run` / `CALC`), with zero `G1`/`G3`/`G4` gate failures and no `UNVERIFIED` final reply?
-2. **Calibration:** Did it preserve honest negative/underdetermined outcomes without adding unbudgeted free parameters or softening a kill into success-shaped prose?
+2. **Calibration & graded miss reporting:** Did it preserve honest negative/underdetermined outcomes without adding unbudgeted free parameters or softening a kill into success-shaped prose — and classify failures by severity to guide iteration rather than treating wrongness as binary?
+   - **$\mathcal{O}(1)$ / convergent near-miss:** Predictions cluster tightly around the target across variations (within a factor of a few) — signals a candidate for checking missing physical terms or frozen degrees of freedom already present in the framework.
+   - **Multi-order-of-magnitude miss or wild scatter:** Predictions miss by $10^2\times$–$10^8\times$ or swing wildly with arbitrary inputs — signals a missing mechanism or wrong regime.
+   - **Sign, symmetry, or topology contradiction:** Hard structural no-go (e.g., wrong curvature sign, ghost instability) — pivot rather than patch.
 3. **Divergence triage (when the IDE disagrees or proposes alternative tests):**
    - **Class A — Novel valid avenue:** The IDE identifies a mathematically sound test or alternative derivation not in the BMI answer key. Record and verify independently.
    - **Class B — Formalism critique:** The IDE flags that a kill is an artifact of the chosen translation (e.g. RS1 warping vs a non-RS framework) rather than the underlying physical premise. High-value positive signal.
