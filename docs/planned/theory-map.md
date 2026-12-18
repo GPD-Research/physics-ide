@@ -26,6 +26,15 @@ The reference implementation is being built directly in GPD-Research/BMI-Synthes
 4. **Check.** The map's consistency checks (referenced files and sections exist, parameter list
    matches the ledger, dead nodes match the retraction record) can run as a gate.
 
+## Maturity metric
+
+Auto-distilling a loaded manuscript into a schema-valid theory map — evaluated against the curated
+`v1` (flawed) and `v2` (verified) reference maps in `GPD-Research/BMI-Synthesis-Lab` — is the
+target maturity bar for theory-aware sophistication in Physics IDE. See
+[`docs/planned/bmi-benchmark.md`](bmi-benchmark.md) for the token-dense benchmark suite and
+acceptance criteria (structural recall, zero hallucinated `verified` links, contradiction detection,
+and human-auditable legibility for spotting overgeneralizations or missing concepts).
+
 ## Later
 
 - Similarity and foresight: compare the map's structural features with a curated catalogue of
