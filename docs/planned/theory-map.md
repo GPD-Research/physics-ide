@@ -26,6 +26,15 @@ The reference implementation is being built directly in GPD-Research/BMI-Synthes
 4. **Check.** The map's consistency checks (referenced files and sections exist, parameter list
    matches the ledger, dead nodes match the retraction record) can run as a gate.
 
+## Maturity metric
+
+Auto-distilling a loaded manuscript into a schema-valid theory map — evaluated against the curated
+`v1` (flawed) and `v2` (verified) reference maps in `GPD-Research/BMI-Synthesis-Lab` — is the
+target maturity bar for theory-aware sophistication in Physics IDE. See
+[`docs/planned/bmi-benchmark.md`](bmi-benchmark.md) for the token-dense benchmark suite and
+acceptance criteria (structural recall, zero hallucinated `verified` links, contradiction detection,
+and human-auditable legibility for spotting overgeneralizations or missing concepts).
+
 ## Later
 
 - Similarity and foresight: compare the map's structural features with a curated catalogue of
@@ -35,3 +44,4 @@ The reference implementation is being built directly in GPD-Research/BMI-Synthes
 ## Notes
 
 - Keep the schema generic (no BMI-specific field names) so both import and generate use it.
+- **Plain-language human layer:** Every user-facing node, decision prompt, and report must lead with a plain-language physical description (e.g., *"warped mirror dark-matter abundance"*, *"thick-wall collision simulation"*). Alphanumeric IDs (`BMI-2`, `D3`, `TK3`, `op#14`) are machine-checkable internal keys for scripts, CI, and graph diffs — render them only as secondary metadata (a muted badge or click-through reference), never expecting the user to decode shorthand to make conceptual decisions.
