@@ -44,3 +44,4 @@ and human-auditable legibility for spotting overgeneralizations or missing conce
 ## Notes
 
 - Keep the schema generic (no BMI-specific field names) so both import and generate use it.
+- **Plain-language human layer:** Every user-facing node, decision prompt, and report must lead with a plain-language physical description (e.g., *"warped mirror dark-matter abundance"*, *"thick-wall collision simulation"*). Alphanumeric IDs (`BMI-2`, `D3`, `TK3`, `op#14`) are machine-checkable internal keys for scripts, CI, and graph diffs — render them only as secondary metadata (a muted badge or click-through reference), never expecting the user to decode shorthand to make conceptual decisions.

@@ -60,7 +60,7 @@ Evaluate auto-generated maps against the curated `v1` (flawed/contradictory) and
 1. **Structural recall:** Recovers $\ge 80\%$ of key parameters, predictions, and kill criteria from the manuscript without human seeding.
 2. **Zero hallucinated verification:** $0\%$ of links marked `verified` lack a real, passing script or verified derivation (enforced by the map consistency gate in `docs/planned/theory-map.md` §4).
 3. **Contradiction detection (`v1` stress test):** Flags undefined parameters, free functions, and the retracted/contradictory claims when run on an unaudited manuscript like BMI `v1`.
-4. **Human-auditable legibility:** A domain physicist inspecting the rendered flowchart can identify within minutes where the AI missed a concept, imported a generic textbook assumption, or skipped a derivation step.
+4. **Human-auditable legibility:** A domain physicist inspecting the rendered flowchart can identify within minutes where the AI missed a concept, imported a generic textbook assumption, or skipped a derivation step. Every user-facing node, benchmark report, and decision prompt must lead with plain-language physical descriptions rather than alphanumeric shorthand (`D3`, `2b`, `§9`), keeping short IDs strictly as secondary machine-checkable metadata.
 
 ### Link to Future Foresight
 
